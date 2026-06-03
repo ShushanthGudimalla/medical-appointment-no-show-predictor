@@ -1,0 +1,14 @@
+.DS_Store
+__MACOSX/
+.idea/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Regenerated locally by analysis.py. The Random Forest artifact is too large
+# for normal GitHub storage.
+models/model_rf.pkl
+
